@@ -1,0 +1,29 @@
+header {
+  margin: 1px;
+  padding: 20px;
+  background-color: black;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+body{
+    background-color: aquamarine;
+}
+.box1{
+    height: 500px;
+    width: 500px;
+    background-color: black;
+    color: aliceblue;
+}
+.box2{
+    height: 500px;
+    width: 500px;
+    background-color: blue;
+}
+.two-boxes{
+    display: flex;
+    justify-content: space-evenly;
+}
+h1 {
+    text-align: center  ;
+}
